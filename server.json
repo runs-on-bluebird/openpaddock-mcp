@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.openpaddock/mcp",
+  "title": "openpaddock.ai",
+  "description": "Verified motorsports venue, track layout, and circuit-composition data with issue reporting.",
+  "version": "0.1.0",
+  "websiteUrl": "https://openpaddock.ai",
+  "repository": {
+    "url": "https://github.com/runs-on-bluebird/openpaddock-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://openpaddock.ai/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.openpaddock.ai/mcp"
+    }
+  ]
+}
