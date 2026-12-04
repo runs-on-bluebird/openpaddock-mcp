@@ -33,6 +33,7 @@ gemini mcp add --transport http openpaddock https://mcp.openpaddock.ai/mcp
   ```bash
   grok mcp add --transport http openpaddock https://mcp.openpaddock.ai/mcp
   ```
+- **Instinct:** In *Connected Apps / Integrations → Add custom MCP server*, paste `https://mcp.openpaddock.ai/mcp` (Streamable HTTP, no auth required), or text Instinct to remember `https://mcp.openpaddock.ai/mcp` as your motorsports venue & track layout MCP server.
 - **Cursor / VS Code / ChatGPT / Windsurf / Perplexity:** See copy-ready configs and 1-click install links at https://openpaddock.ai.
 
 ---
