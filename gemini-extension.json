@@ -1,7 +1,7 @@
 {
   "name": "openpaddock",
-  "version": "0.1.0",
-  "description": "Verified motorsports venue, track layout, and circuit-composition data via Open Paddock.ai remote MCP.",
+  "version": "0.2.0",
+  "description": "Verified motorsports venue, track layout, geometry, radio, circuit-overlap, and route MCP tools.",
   "mcpServers": {
     "openpaddock": {
       "httpUrl": "https://mcp.openpaddock.ai/mcp",
